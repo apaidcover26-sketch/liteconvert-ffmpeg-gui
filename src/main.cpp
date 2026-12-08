@@ -1,3 +1,5 @@
+// Copyright (C) 2026 apaidcover26-sketch
+// SPDX-License-Identifier: GPL-3.0-or-later
 // 轻转 LiteConvert —— 轻量格式转换工具（纯 Win32 + FFmpeg）
 // 构建：运行项目根目录的 build.bat
 #define WIN32_LEAN_AND_MEAN

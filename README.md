@@ -82,6 +82,6 @@ tests/selftest.cpp  命令行自测程序
 
 ## 许可证
 
-本项目采用 [MIT](LICENSE) 许可证。
+本项目采用 [GPL-3.0](LICENSE) 许可证：可以自由使用、修改和分发，但分发修改版时必须同样以 GPL-3.0 开源。
 
 Release 中附带的 FFmpeg 可执行文件来自 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) 的 essentials 构建，采用 GPL v3 许可证。本程序只以独立进程方式调用 FFmpeg，不链接其代码。FFmpeg 源码见 <https://ffmpeg.org/download.html>。
